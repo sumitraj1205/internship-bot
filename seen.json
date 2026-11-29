@@ -5,6 +5,9 @@
 "az:5935550291",
 "az:5939427947",
 "az:5954488639",
+"az:5977103128",
+"az:5978241634",
+"az:5979858454",
 "gh:cresta:5213417008",
 "gh:upstart:8213476",
 "rl:4053ae0c31c2ef60",
@@ -33,10 +36,12 @@
 "rs:2b3f420d68c831c7",
 "rs:2faef5b61bcb7858",
 "rs:39bd3917d277b7db",
+"rs:3b5e70f17992b786",
 "rs:409a2e86964a18c0",
 "rs:40b14386e586a1ac",
 "rs:40c9f78013cc92c6",
 "rs:423cf714e8f4eeb4",
+"rs:434787aa5030edfa",
 "rs:454b4ccdd32785bb",
 "rs:45b1ffc15ec032ac",
 "rs:46b6812c339690c6",
@@ -83,6 +88,7 @@
 "rs:975d42245a567864",
 "rs:9ab1481095905654",
 "rs:a0c9762fd713e573",
+"rs:a139bf2abc0a4f98",
 "rs:a278437a75bf402f",
 "rs:a40505821eb801e0",
 "rs:a467843ece986623",
@@ -115,6 +121,7 @@
 "rs:d5a8e61f547836bd",
 "rs:d63b72b39cafc426",
 "rs:d6a4a005382177d8",
+"rs:d8e253b291662623",
 "rs:d910bc6629a27f73",
 "rs:d99570342e9fe588",
 "rs:da612d4da9c30e9b",
@@ -1388,9 +1395,9 @@
 "watch_ready": true,
 "usage": {
 "2026-11": {
-"Adzuna": 15,
-"JSearch": 5,
-"Jooble": 30
+"Adzuna": 18,
+"JSearch": 6,
+"Jooble": 35
 }
 }
 }
