@@ -17,6 +17,7 @@
 "rl:6cbb4630e8149016",
 "rl:c175e65e24249479",
 "rl:dc1ddd2fbd5d4f66",
+"rs:00a58ab9c51a8b36",
 "rs:0182d7e314c06624",
 "rs:061a84cd0d089667",
 "rs:0b5cda3852e62074",
@@ -46,6 +47,7 @@
 "rs:40c9f78013cc92c6",
 "rs:423cf714e8f4eeb4",
 "rs:434787aa5030edfa",
+"rs:447b61a5f7362035",
 "rs:454b4ccdd32785bb",
 "rs:45b1ffc15ec032ac",
 "rs:46b6812c339690c6",
@@ -1408,9 +1410,9 @@
 "watch_ready": true,
 "usage": {
 "2026-12": {
-"Adzuna": 4,
-"JSearch": 2,
-"Jooble": 10
+"Adzuna": 7,
+"JSearch": 3,
+"Jooble": 15
 }
 }
 }
