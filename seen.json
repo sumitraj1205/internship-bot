@@ -148,6 +148,7 @@
 "rs:e526d6f6af97964e",
 "rs:ee23bbe1f28de457",
 "rs:ee96c890e28db998",
+"rs:f00af0210c345364",
 "rs:f11e572a865be328",
 "rs:f1afceb1c0b77b32",
 "rs:f492dddfd42cf47f",
@@ -1414,9 +1415,9 @@
 "watch_ready": true,
 "usage": {
 "2026-12": {
-"Adzuna": 7,
-"JSearch": 3,
-"Jooble": 20
+"Adzuna": 10,
+"JSearch": 4,
+"Jooble": 25
 }
 }
 }
